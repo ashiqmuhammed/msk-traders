@@ -312,6 +312,40 @@ textarea {
   background-color: #0f62d1;
 }
 
+.btn-whatsapp {
+  background-color: #25d366;
+  color: #ffffff;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1da851;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(37, 211, 102, 0.28);
+}
+
+.whatsapp-float {
+  position: fixed;
+  right: 1.35rem;
+  bottom: 1.35rem;
+  z-index: 950;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background-color: #25d366;
+  color: #ffffff;
+  padding: 0.78rem 1.15rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(20, 24, 29, 0.22);
+  transition: transform var(--transition), background-color var(--transition);
+}
+
+.whatsapp-float:hover {
+  background-color: #1da851;
+  transform: translateY(-2px);
+}
+
 /* ==========================================================================
    Hero Section
    ========================================================================== */

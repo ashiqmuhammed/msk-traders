@@ -144,12 +144,14 @@ document.addEventListener('DOMContentLoaded', () => {
         .filter(Boolean)
         .join('\n');
 
+      const whatsappUrl = `https://wa.me/919744868765?text=${encodeURIComponent(inquiryBody)}`;
+
       if (rfqSummaryProduct) {
         rfqSummaryProduct.textContent = `${product} (${quantity})`;
       }
 
       if (whatsappSendLink) {
-        whatsappSendLink.href = `https://wa.me/919744868765?text=${encodeURIComponent(inquiryBody)}`;
+        whatsappSendLink.href = whatsappUrl;
       }
 
       if (emailSendLink) {
@@ -160,6 +162,9 @@ document.addEventListener('DOMContentLoaded', () => {
       if (rfqSuccess) {
         rfqSuccess.hidden = false;
       }
+
+      // Open WhatsApp directly with the user's entered inquiry
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
     });
   }
 });
