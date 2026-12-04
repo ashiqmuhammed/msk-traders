@@ -1008,6 +1008,40 @@ textarea {
 }
 
 /* ==========================================================================
+   Wholesale FAQ Section
+   ========================================================================== */
+.faq-section {
+  background-color: #ffffff;
+  border-top: 1px solid var(--border);
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.faq-item {
+  background: var(--bg-warm);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.35rem;
+}
+
+.faq-item h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--secondary);
+  margin-bottom: 0.45rem;
+}
+
+.faq-item p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* ==========================================================================
    Contact & Google Maps Section
    ========================================================================== */
 .contact-section {
@@ -1302,6 +1336,7 @@ textarea {
   .pillars-grid,
   .products-grid,
   .about-blocks,
+  .faq-grid,
   .form-row,
   .footer-grid {
     grid-template-columns: 1fr;
